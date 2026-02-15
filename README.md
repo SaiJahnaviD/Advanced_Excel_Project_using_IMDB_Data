@@ -1,6 +1,6 @@
 # Advanced_Excel_Project_using_IMDB_Data
 
-## Analysis Report
+## Analysis Steps and Process
 
 ## 1. Data Cleaning and Preprocessing
 Data cleaning is the most important step before performing any analysis. In this project, unnecessary columns that do not contribute to the analysis are removed. Rows containing null or missing values in critical columns such as `budget`, `gross`, `imdb_score`, `title_year`, and `director_name` are either dropped or handled appropriately. Data types are corrected where required, and duplicate movie records are removed to ensure data consistency and accuracy.
